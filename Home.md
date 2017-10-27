@@ -20,14 +20,14 @@
 1. Create an org/space named black-duck-hub-service-broker/broker, respectively
 1. Target the black-duck-hub-service-broker/broker org/space
 1. Edit manifest.yml; Modify the following
-    * HUB_HOST to the address of your Black Duck Software Hub instance
-    * HUB_LOGIN
+    * **HUB_HOST** to the address of your Black Duck Software Hub instance
+    * **HUB_LOGIN**
         * edit "identity" value to the account username on your Black Duck Hub instance
         * edit "password" value to the account password for the user in "identity"
-    * HUB_PORT to the port on which your instance of the Black Duck Hub is listening if different than 443
-    * HUB_SCHEME – either "http" or "https" depending on your Black Duck Hub network setup
-    * SECURITY_USER_NAME can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker
-    * SECURITY_USER_PASSWORD can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker
+    * **HUB_PORT** to the port on which your instance of the Black Duck Hub is listening if different than 443
+    * **HUB_SCHEME** – either "http" or "https" depending on your Black Duck Hub network setup
+    * **SECURITY_USER_NAME** can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker
+    * **SECURITY_USER_PASSWORD** can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker
 1. Push the black-duck-service-broker to Cloud Foundry
 1. Target the system org
 1. Create the service broker cf csb black-duck-broker \<SECURITY_USER_NAME\> \<SECURITY_USER_PASSWORD\> http://\<location of the service broker app\>
