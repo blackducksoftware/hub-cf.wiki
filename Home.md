@@ -11,9 +11,9 @@
 1. Change directory to \<source dir\>/meta-buildpack
 1. Build the Buildpack `./build`
 1. Change directory to \<source dir\>/hub-cf/black-duck-decorator
-1. Build the Decorator  ./gradlew build
+1. Build the Decorator  `./gradlew build`
 1. Change directory to \<source dir\>/hub-cf/black-duck-broker
-1. Build the Service Broker <code style="background-color:#cccccc;">./gradlew build</code>
+1. Build the Service Broker `./gradlew build`
 
 ### Configuring and Installing the Service Broker
 1. Log in to Cloud Foundry as *admin*
@@ -30,16 +30,12 @@
     * **SECURITY_USER_PASSWORD** can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker
 1. Push the black-duck-service-broker to Cloud Foundry
 1. Target the *system* org
-1. Create the service broker cf csb black-duck-broker \<SECURITY_USER_NAME\> \<SECURITY_USER_PASSWORD\> http://\<location of the service broker app\>
-1. Enable service access cf service-access -b black-duck-broker
-1. Enable services and plans for all developers through marketplace cf enable-service-access black-duck-scan
+1. Create the service broker `cf csb black-duck-broker <SECURITY_USER_NAME> <SECURITY_USER_PASSWORD> http://<location of the service broker app>`
+1. Enable service access `cf service-access -b black-duck-broker`
+1. Enable services and plans for all developers through marketplace `cf enable-service-access black-duck-scan`
 
 ### Installing the Buildpack and Decorator Buildpack
 1. Change directory to \<source dir\>/meta-buildpack
-1. Install the meta-buildpack ./upload
+1. Install the meta-buildpack `./upload`
 1. Change directory to \<source dir\>/hub-cf/black-duck-decorator
-1. Install the Black Duck Decorator ./upload
-
-***
-
-***
+1. Install the Black Duck Decorator `./upload`
