@@ -21,9 +21,12 @@
 1. Target the *black-duck-hub-service-broker/broker* org/space
 1. Edit manifest.yml; Modify the following
     * **HUB_HOST** to the address of your Black Duck Software Hub instance
-    * **HUB_LOGIN**
-        * edit "identity" value to the account username on your Black Duck Hub instance
-        * edit "password" value to the account password for the user in "identity"
+    * **HUB_LOGIN** JSON encoded value with the following format:
+        ```JSON
+        {"identity":"<identity value>", "password":"<password value>"}
+        ```
+        * edit **\<identity value\>** to be the account username on your Black Duck Hub instance
+        * edit **\<password value\>** to be the account password for the user in "identity"
     * **HUB_PORT** to the port on which your instance of the Black Duck Hub is listening if different than 443
     * **HUB_SCHEME** – either "http" or "https" depending on your Black Duck Hub network setup
     * **SECURITY_USER_NAME** can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker
