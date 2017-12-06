@@ -57,7 +57,7 @@
        <td>Can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker</td>
      </tr>
    </table>
-1. Push the black-duck-broker to Cloud Foundry with the *-p build/libs/\*.jar* flag
+1. Push the black-duck-broker to Cloud Foundry with the *-p build/distributions/\*.zip* flag
 1. Target the *system* org
 1. Create the service broker `cf csb black-duck-broker <SECURITY_USER_NAME> <SECURITY_USER_PASSWORD> http://<location of the service broker app>`
 1. Enable service access `cf service-access -b black-duck-broker`
