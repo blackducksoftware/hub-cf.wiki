@@ -10,28 +10,54 @@
 1. Clone the Black Duck Software hub-cf GitHub repository <https://github.com/blackducksoftware/hub-cf.git>
 1. Change directory to \<source dir\>/meta-buildpack
 1. Build the Buildpack `./build`
-1. Change directory to \<source dir\>/hub-cf/black-duck-decorator
-1. Build the Decorator  `./gradlew build`
-1. Change directory to \<source dir\>/hub-cf/black-duck-broker
-1. Build the Service Broker `./gradlew build`
+1. Change directory to \<source dir\>/hub-cf
+1. Build the Service Broker and Decorator  `./gradlew build`
 
 ### Configuring and Installing the Service Broker
 1. Log in to Cloud Foundry as *admin*
 1. Create an *org/space* named *black-duck-hub-service-broker/broker*, respectively
 1. Target the *black-duck-hub-service-broker/broker* org/space
-1. Edit manifest.yml; Modify the following
-    * **HUB_HOST** to the address of your Black Duck Software Hub instance
-    * **HUB_LOGIN** JSON encoded value with the following format:
-        ```JSON
-        {"identity":"<identity value>", "password":"<password value>"}
-        ```
-        * edit **\<identity value\>** to be the account username on your Black Duck Hub instance
-        * edit **\<password value\>** to be the account password for the user in "identity"
-    * **HUB_PORT** to the port on which your instance of the Black Duck Hub is listening if different than 443
-    * **HUB_SCHEME** – either "http" or "https" depending on your Black Duck Hub network setup
-    * **SECURITY_USER_NAME** can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker
-    * **SECURITY_USER_PASSWORD** can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker
-1. Push the black-duck-service-broker to Cloud Foundry
+1. Push the black-duck-broker to Cloud Foundry with the *--no-start* flag
+1. Run `cf set-env black-duck-broker <environment variable> <environment variable value>`, replacing \<environment variable\> and \<environment variable value\> for **each** of the variable/value combinations in the following table:
+   <table>
+     <tr>
+       <th>Environment Variable</th>
+       <th>Value</th>
+     </tr>
+     <tr>
+       <td>HUB_HOST</td>
+       <td>The address of your Black Duck Software Hub instance</td>
+     </tr>
+     <tr>
+       <td>HUB_LOGIN</td>
+       <td>JSON encoded value with the following format: <br/>
+           <pre lang="JSON"> 
+           {"identity":"&lt;identity value&gt;", "password":"&lt;password value&gt;"}
+           </pre>
+           <ul>
+             <li>edit <b>&lt;identity value&gt;</b> to be the account username on your Black Duck Hub instance</li> 
+             <li>edit <b>&lt;password value&gt;</b> to be the account password for the user in "identity"</li>
+           </ul>
+       </td>
+     </tr>
+     <tr>
+       <td>HUB_PORT</td>
+       <td>The port on which your instance of the Black Duck Hub is listening if different than 443</td>
+     </tr>
+     <tr>
+       <td>HUB_SCHEME</td>
+       <td>Either "http" or "https" depending on your Black Duck Hub network setup</td>
+     </tr>
+     <tr>
+       <td>SECURITY_USER_NAME</td>
+       <td>Can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker</td>
+     </tr>
+     <tr>
+       <td>SECURITY_USER_PASSWORD</td>
+       <td>Can be anything as this will also be supplied to Cloud Foundry when the service broker is created and is used to authenticate Cloud Foundry to the service broker</td>
+     </tr>
+   </table>
+1. Push the black-duck-broker to Cloud Foundry with the *-p build/libs/\*.jar* flag
 1. Target the *system* org
 1. Create the service broker `cf csb black-duck-broker <SECURITY_USER_NAME> <SECURITY_USER_PASSWORD> http://<location of the service broker app>`
 1. Enable service access `cf service-access -b black-duck-broker`
