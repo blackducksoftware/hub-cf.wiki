@@ -2,7 +2,7 @@
 # Obtaining the Decorator and Service Broker
 ## Building latest from source - **Recommended**
 ## Using a previous release
-# Configuring and Installing the Service Broker
+# [Configuring and Installing the Service Broker](https://github.com/blackducksoftware/hub-cf/wiki/Configuring%20and%20Installing%20the%20Service%20Broker)
 # Installing the Buildpack and Decorator Buildpack
 
 ## Step-by-step guide
