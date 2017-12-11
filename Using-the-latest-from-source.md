@@ -6,3 +6,11 @@
 1. Build the Buildpack `./build`
 1. Change directory to \<source dir\>/hub-cf
 1. Build the Service Broker and Decorator  `./gradlew build`
+----
+<table width="100%" border="0">
+  <tr>
+    <th width="50%" align="left"><a href="https://github.com/blackducksoftware/hub-cf/wiki/Prerequisites">&lt;-
+ Previous (Prerequisites)</a></th>
+    <th width="50%" align="right"><a href="https://github.com/blackducksoftware/hub-cf/wiki/Configuring%20and%20Installing%20th%20Service%20Broker">Next -&gt; (Configuring and Installing Service Broker)</a></th>
+  </tr>
+</table>
