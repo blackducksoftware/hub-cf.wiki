@@ -49,3 +49,11 @@
 1. Create the service broker `cf csb black-duck-broker <SECURITY_USER_NAME> <SECURITY_USER_PASSWORD> http://<location of the service broker app>`
 1. Enable service access `cf service-access -b black-duck-broker`
 1. Enable services and plans for all developers through marketplace `cf enable-service-access black-duck-scan`
+----
+<table width="100%" border="0">
+  <tr>
+    <th width="50%" align="left"><a href="https://github.com/blackducksoftware/hub-cf/wiki/Obtaining%20the%20Decorator%20and%20Service%20Broker">&lt;-
+ Previous (Obtaining the Decorator and Service Broker)</a></th>
+    <th width="50%" align="right"><a href="https://github.com/blackducksoftware/hub-cf/wiki/Installing%20the%20Buildpack%20and%20Decorator%20Buildpack">Next -&gt; (Installing the Buildpack and Decorator Buildpack)</a></th>
+  </tr>
+</table>
