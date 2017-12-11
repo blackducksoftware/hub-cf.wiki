@@ -5,7 +5,8 @@
 ----
 <table width="100%" border="0">
   <tr>
-    <th width="50%"></th>
-    <th width="50%" align="right"><a href="https://github.com/blackducksoftware/hub-cf/wiki/Prerequisites">Next-> (Prerequisites)</a></th>
+    <th width="40%"></th>
+    <th width="30%"></th>
+    <th width="30%" align="right"><a href="https://github.com/blackducksoftware/hub-cf/wiki/Prerequisites">Next -&gt; (Prerequisites)</a></th>
   </tr>
 </table>
