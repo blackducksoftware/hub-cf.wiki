@@ -1,6 +1,9 @@
-## Prerequisites
-* Installed Open Source Cloud Foundry environment
-* Access to the Cloud Foundry environment admin account 
+# [Prerequisites](https://github.com/blackducksoftware/hub-cf/wiki/Prerequisites)
+# Obtaining the Decorator and Service Broker
+## Building latest from source - **Recommended**
+## Using a previous release
+# Configuring and Installing the Service Broker
+# Installing the Buildpack and Decorator Buildpack
 
 ## Step-by-step guide
 ### Obtaining and Building the Decorator and Service Broker
