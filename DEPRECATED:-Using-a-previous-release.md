@@ -1,3 +1,5 @@
+## These instructions are no longer valid as the meta-buildpack has been deprecated.
+
 1. Create a directory for source code <source dir>
 1. cd \<source dir\>
 1. Clone the meta-buildpack GitHub repository <https://github.com/cf-platform-eng/meta-buildpack.git>
