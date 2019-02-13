@@ -1,3 +1,5 @@
+## These instructions are no longer valid as the meta-buildpack has been deprecated.
+
 1. cd \<source dir\>/hub-cf/\<broker dir\>
    * If [using the latest from source](https://github.com/blackducksoftware/hub-cf/wiki/Using%20the%20latest%20from%20source), \<broker dir\> is black-duck-broker
    * If [using a previous release](https://github.com/blackducksoftware/hub-cf/wiki/Using%20a%20previous%20release), \<broker dir\> is black-duck-broker-\<version\>
