@@ -1,3 +1,5 @@
+## These instructions are no longer valid as the meta-buildpack has been deprecated.
+
 1. Change directory to \<source dir\>/meta-buildpack
 1. Install the meta-buildpack `./upload`
 1. Change directory to \<source dir\>/hub-cf/black-duck-decorator
