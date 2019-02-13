@@ -1,5 +1,5 @@
-# Introduction
-* [Home](https://github.com/blackducksoftware/hub-cf/wiki/Home)
+## Introduction
+*  **[Home](https://github.com/blackducksoftware/hub-cf/wiki/Home)**
 
-# Deprecated
+## Deprecated
 * 
