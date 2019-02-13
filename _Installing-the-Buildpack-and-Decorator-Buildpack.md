@@ -7,7 +7,7 @@
 ----
 <table width="100%" border="0">
   <tr>
-    <th width="50%" align="left"><a href="https://github.com/blackducksoftware/hub-cf/wiki/Configuring%20and%20Installing%20the%20Service%20Broker">&lt;-
+    <th width="50%" align="left"><a href="https://github.com/blackducksoftware/hub-cf/wiki/_Configuring%20and%20Installing%20the%20Service%20Broker">&lt;-
  Previous (Configuring and Installing the Service Broker)</a></th>
     <th width="50%"></th>
   </tr>
